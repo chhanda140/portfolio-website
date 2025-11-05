@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic HTML (Task 1) -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Chhanda Behera</title>
+
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <!-- Header (Task 2) -->
+    <header class="site-header" role="banner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">YN</div>
+        <div>
+          <div class="brand-name">Chhanda Behera</div>
+          <div class="brand-sub">Software Developer</div>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="mode-toggle" title="Day / Night (visual)">☀️ / 🌙</div>
+    </header>
+
+    <!-- Home / Hero (Task 3) -->
+    <section id="home" class="hero" aria-labelledby="home-heading">
+      <div class="intro">
+        <h1 id="home-heading">Hello, I'm <span class="accent">Chhanda Behera</span></h1>
+        <p class="lead">I build responsive and accessible web interfaces using HTML, CSS and JavaScript.</p>
+
+        <div class="socials" aria-label="Social links">
+          <a href="https://www.linkedin.com/in/chhanda-behera" target="_blank" rel="noopener" title="LinkedIn">in</a>
+          <a href="https://github.com/chhanda-behera" target="_blank" rel="noopener" title="GitHub">gh</a>
+          <a href="https://www.instagram.com/chhanda_behera" target="_blank" rel="noopener" title="Instagram">ig</a>
+        </div>
+
+
+        <a class="resume-btn" href="assets/Resume.pdf" download>Download Resume</a>
+      </div>
+
+      <div class="profile-wrap" aria-hidden="false" role="img" aria-label="Profile picture">
+        <img src="assets/profile.jpg" alt="Profile picture">
+      </div>
+    </section>
+
+    <!-- About (Task 4) -->
+    <section id="about" class="about" aria-labelledby="about-heading">
+      <div class="about-img">
+        <img src="assets/about.jpg" alt="About portrait">
+      </div>
+      <div class="about-text">
+        <h2 id="about-heading">About Me</h2>
+        <p>Software Developer with a solid foundation in Python, JavaScript, SQL, and web technologies. Experience in software support, data handling, and building small-scale web applications. </p>
+        <button class="readmore">Read More</button>
+      </div>
+    </section>
+
+    <!-- Main grid: Projects + Sidebar (Tasks 5-7) -->
+    <div class="main-grid">
+
+      <main>
+        <!-- Projects (Task 7) -->
+        <section id="projects" aria-labelledby="projects-heading">
+          <div class="section-head">
+            <h2 id="projects-heading">Projects</h2>
+            <div class="sub muted">6 projects — interactive cards</div>
+          </div>
+
+          <div class="projects-grid" role="list">
+            <article class="project-card" role="listitem" tabindex="0" aria-label="Project 1">
+              <div class="project-thumb">
+                <img src="assets/project1.jpg" alt="Project 1 preview">
+              </div>
+              <div class="project-title">my-shop</div>
+              <div class="project-desc">Next.js e-commerce style product catalog (Assignment Project) </div>
+            </article>
+
+            <article class="project-card" role="listitem" tabindex="0" aria-label="Project 2">
+              <div class="project-thumb">
+                <img src="assets/project2.jpg" alt="Project 2 preview">
+              </div>
+              <div class="project-title">book-finder</div>
+              <div class="project-desc">A simple Book Finder app using Open Library API.</div>
+            </article>
+
+            <article class="project-card" role="listitem" tabindex="0" aria-label="Project 3">
+              <div class="project-thumb">
+                <img src="assets/project3.jpg" alt="Project 3 preview">
+              </div>
+              <div class="project-title">ecourts-checker</div>
+              <div class="project-desc">Python script to check eCourts case listings (by CNR or Case Type).</div>
+            </article>
+
+            <article class="project-card" role="listitem" tabindex="0" aria-label="Project 4">
+              <div class="project-thumb">
+                <img src="assets/project4.jpg" alt="Project 4 preview">
+              </div>
+              <div class="project-title">figma-frontend-assignment</div>
+              <div class="project-desc">Figma to HTML/CSS/JS Front-End Assignment – Fully responsive design.</div>
+            </article>
+
+            <article class="project-card" role="listitem" tabindex="0" aria-label="Project 5">
+              <div class="project-thumb">
+                <img src="assets/project5.jpg" alt="Project 5 preview">
+              </div>
+              <div class="project-title">FakeBinanceBot </div>
+              <div class="project-desc">A simple Python-based CLI trading simulator that mimics Binance trading features.</div>
+            </article>
+
+            <article class="project-card" role="listitem" tabindex="0" aria-label="Project 6">
+              <div class="project-thumb">
+                <img src="assets/project6.jpg" alt="Project 6 preview">
+              </div>
+              <div class="project-title">school-management-dashboard </div>
+              <div class="project-desc">school-management-dashboard </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Contact (Task 8) -->
+        <section id="contact" aria-labelledby="contact-heading">
+          <div class="section-head">
+            <h2 id="contact-heading">Contact</h2>
+            <div class="sub muted">Name, email, message & submit</div>
+          </div>
+
+          <form class="contact" action="mailto:your.email@example.com" method="post" enctype="text/plain">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+
+            <button type="submit" class="submit-btn">Submit</button>
+          </form>
+        </section>
+      </main>
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <!-- Skills (Task 5) -->
+        <section id="skills" class="skills-card" aria-labelledby="skills-heading">
+          <div class="section-head">
+            <h3 id="skills-heading">Skills</h3>
+            <div class="sub muted">Progress indicators</div>
+          </div>
+
+          <div class="skill">
+            <div class="label"><span>HTML & CSS</span><span>95%</span></div>
+            <div class="progress" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"><i style="width:95%"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="label"><span>JavaScript</span><span>85%</span></div>
+            <div class="progress" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"><i style="width:85%"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="label"><span>React</span><span>80%</span></div>
+            <div class="progress" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"><i style="width:80%"></i></div>
+          </div>
+        </section>
+
+        <!-- Certifications (Task 6) -->
+        <section id="certifications" class="certs-card">
+          <div class="section-head">
+            <h3>Certifications</h3>
+            <div class="sub muted">Click to open</div>
+          </div>
+
+          <article class="cert-card">
+            <h4>Frontend Web Dev</h4>
+            <div class="meta muted">Issuing Org — Jan 2025</div>
+            <div class="cert-actions"><a class="cert-link" href="assets/cert-frontend.pdf" target="_blank" rel="noopener">View Certificate</a></div>
+          </article>
+
+          <article class="cert-card">
+            <h4>React Intermediate</h4>
+            <div class="meta muted">Issuing Org — Mar 2025</div>
+            <div class="cert-actions"><a class="cert-link" href="assets/cert-react.pdf" target="_blank" rel="noopener">View Certificate</a></div>
+          </article>
+
+          <article class="cert-card">
+            <h4>JavaScript Essentials</h4>
+            <div class="meta muted">Issuing Org — Aug 2024</div>
+            <div class="cert-actions"><a class="cert-link" href="assets/cert-js.pdf" target="_blank" rel="noopener">View Certificate</a></div>
+          </article>
+        </section>
+      </aside>
+
+    </div> <!-- end main-grid -->
+
+    <!-- Footer (Task 9) -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-left">
+        <div class="brand-name">Chhanda Behera</div>
+        <div class="muted">chhandabehera140@gmail.com</div>
+      </div>
+      <div class="foot-actions">
+        <a href="tel:+911234567890">Call</a>
+        <a href="mailto:chhandabehera140@gmail.com">Email</a>
+      </div>
+    </footer>
+
+  </div> <!-- .wrap -->
+</body>
+</html>
